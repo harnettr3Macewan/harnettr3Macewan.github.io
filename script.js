@@ -18,6 +18,9 @@ const toyotaRegions = [
   ["Other Regions", 1262, 100.2]
 ];
 
+const CAD_PER_KRW = 0.001076;
+const CAD_PER_JPY = 0.00894;
+
 function renderBars(containerId, rows, options = {}) {
   const el = document.getElementById(containerId);
   if (!el) return;
@@ -124,7 +127,11 @@ if (genesisTable) {
 
 renderSignedBars("toyota-region-income", [
   ["Japan",1802.3],["North America",-5.6],["Europe",317.7],["Asia",645.4],["Other",243]
-], {max:1802.3, format:v => `${v > 0 ? "+" : ""}¥${v.toFixed(1)}B`, color:"var(--toyota)"});
+], {
+  max:1802.3,
+  format:v => `${v < 0 ? "−" : ""}CAD $${(Math.abs(v) * CAD_PER_JPY).toFixed(2)}B`,
+  color:"var(--toyota)"
+});
 
 renderBars("kia-revenue-chart", [
   ["America (KUS)",22435827],
@@ -132,7 +139,10 @@ renderBars("kia-revenue-chart", [
   ["Korea",15906311],
   ["Other Regions",5019771],
   ["America (Other)",4631569]
-], {format:v => `₩${(v/1000000).toFixed(1)}T`, color:"var(--kia)"});
+], {
+  format:v => `CAD $${(v / 1000000 * CAD_PER_KRW * 1000).toFixed(2)}B`,
+  color:"var(--kia)"
+});
 
 renderBars("forecast-region-chart", [
   ["North America",2960],["Japan",2080],["Asia",1820],["Other",1670],["Europe",1230]
