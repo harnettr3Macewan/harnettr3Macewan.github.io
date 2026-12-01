@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A statistical comparison of Hyundai, Kia, Genesis, Toyota and Lexus.">
+  <title>Auto Brands | Global comparison</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="Auto Brands home">
+      <span class="brand-mark">A<span>B</span></span>
+      <span>AUTO BRANDS</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#overview">Overview</a>
+      <a href="#scale">Scale</a>
+      <a href="#powertrains">Powertrains</a>
+      <a href="#profitability">Profitability</a>
+      <a href="#forecast">Forecast</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">MARKET PULSE / 2026</p>
+        <h1>Five brands.<br><em>One global road.</em></h1>
+        <p class="lede">A data-led comparison of Hyundai, Kia, Genesis, Toyota and Lexus, using the latest reported 2026 sales and financial figures.</p>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-label">Toyota + Lexus</span>
+        <strong>8.02M</strong>
+        <small>retail vehicles reported</small>
+      </div>
+    </section>
+
+    <section id="overview" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">SECTION 01</p>
+        <h2>Scale and reach</h2>
+        <p>Toyota and the Hyundai Group operate at very different reporting scales. These views separate brand-level, regional and financial measures.</p>
+      </div>
+
+      <div class="brand-grid">
+        <article class="brand-card">
+          <div class="brand-name"><span class="dot toyota"></span>TOYOTA</div>
+          <strong>7.302M</strong>
+          <p>consolidated 9M FY2026 sales</p>
+        </article>
+        <article class="brand-card">
+          <div class="brand-name"><span class="dot lexus"></span>LEXUS</div>
+          <strong>Included</strong>
+          <p>in Toyota + Lexus retail total</p>
+        </article>
+        <article class="brand-card">
+          <div class="brand-name"><span class="dot hyundai"></span>HYUNDAI</div>
+          <strong>931,211</strong>
+          <p>global Q3 2026 units</p>
+        </article>
+        <article class="brand-card">
+          <div class="brand-name"><span class="dot kia"></span>KIA</div>
+          <strong>₩62.5T</strong>
+          <p>Kia H1 2026 revenue</p>
+        </article>
+        <article class="brand-card">
+          <div class="brand-name"><span class="dot genesis"></span>GENESIS</div>
+          <strong>22,645</strong>
+          <p>U.S. sales in Q3 2026</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="scale" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">SECTION 02</p>
+        <h2>Regional sales</h2>
+        <p>Q3 2026 for Hyundai and first nine months of FY2026 for Toyota. Units are shown in thousands for a direct visual scale.</p>
+      </div>
+
+      <div class="comparison-grid">
+        <article class="chart-card wide">
+          <div class="card-head">
+            <div>
+              <p class="chart-kicker">HYUNDAI</p>
+              <h3>Regional mix / Q3</h3>
+            </div>
+            <strong class="total">931.2K</strong>
+          </div>
+          <div id="hyundai-region-chart" class="bar-chart"></div>
+        </article>
+
+        <article class="chart-card wide">
+          <div class="card-head">
+            <div>
+              <p class="chart-kicker">TOYOTA + LEXUS</p>
+              <h3>Regional mix / 9M FY2026</h3>
+            </div>
+            <strong class="total">7.302M</strong>
+          </div>
+          <div id="toyota-region-chart" class="bar-chart"></div>
+        </article>
+      </div>
+
+      <article class="chart-card note-card">
+        <div class="finding-label">THE CROSSED-LINE FINDING</div>
+        <p><strong>Toyota's report is 4.5× the scale of the available Toyota retail metric</strong> in aggregate units, while North America leads Toyota regional volume at 2.318M and Hyundai regional volume at 325,098 units. Reporting periods and scopes differ.</p>
+      </article>
+
+      <div class="comparison-grid">
+        <article class="chart-card">
+          <div class="card-head">
+            <div><p class="chart-kicker">HYUNDAI</p><h3>YoY change by region</h3></div>
+          </div>
+          <div id="hyundai-yoy-chart" class="bar-chart signed"></div>
+        </article>
+        <article class="chart-card">
+          <div class="card-head">
+            <div><p class="chart-kicker">TOYOTA + LEXUS</p><h3>Regional sales index</h3></div>
+          </div>
+          <div id="toyota-yoy-chart" class="bar-chart signed"></div>
+        </article>
+      </div>
+
+      <article class="chart-card table-card">
+        <h3>Regional volumes at a glance</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Region</th><th>Hyundai Q3 2026</th><th>YoY</th><th>Toyota 9M FY2026</th><th>YoY</th></tr></thead>
+            <tbody id="regional-table"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section id="powertrains" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">SECTION 03</p>
+        <h2>The powertrain shift</h2>
+        <p>Hyundai and Toyota report electrification differently, but both show a clear HEV-led portfolio.</p>
+      </div>
+
+      <div class="comparison-grid thirds">
+        <article class="chart-card">
+          <div class="card-head"><div><p class="chart-kicker">HYUNDAI</p><h3>Wholesale segment mix</h3></div></div>
+          <div class="donut-wrap">
+            <div class="donut hyundai-donut"><span>921K</span></div>
+            <div id="hyundai-segment-legend" class="legend"></div>
+          </div>
+        </article>
+        <article class="chart-card">
+          <div class="card-head"><div><p class="chart-kicker">HYUNDAI</p><h3>Powertrain mix</h3></div></div>
+          <div class="donut-wrap">
+            <div class="donut hyundai-power-donut"><span>100%</span></div>
+            <div id="hyundai-power-legend" class="legend"></div>
+          </div>
+        </article>
+        <article class="chart-card">
+          <div class="card-head"><div><p class="chart-kicker">TOYOTA</p><h3>Electrified retail mix</h3></div></div>
+          <div class="donut-wrap">
+            <div class="donut toyota-power-donut"><span>3.742M</span></div>
+            <div id="toyota-power-legend" class="legend"></div>
+          </div>
+        </article>
+      </div>
+
+      <article class="chart-card">
+        <div class="card-head">
+          <div><p class="chart-kicker">ELECTRIFIED PENETRATION</p><h3>Hyundai vs Toyota</h3></div>
+        </div>
+        <div class="metric-compare">
+          <div class="metric-row">
+            <div class="metric-label"><span>HYUNDAI</span><strong>26.7%</strong></div>
+            <div class="track"><span class="fill hyundai" style="--pct:26.7%"></span></div>
+            <small>246K of 921K units</small>
+          </div>
+          <div class="metric-row">
+            <div class="metric-label"><span>TOYOTA + LEXUS</span><strong>46.7%</strong></div>
+            <div class="track"><span class="fill toyota" style="--pct:46.7%"></span></div>
+            <small>3.742M xEV retail units / FY2026</small>
+          </div>
+        </article>
+
+      <article class="chart-card">
+        <div class="card-head"><div><p class="chart-kicker">TOYOTA GROWTH</p><h3>Electrified powertrain index</h3></div></div>
+        <div id="toyota-xev-growth" class="bar-chart"></div>
+      </article>
+
+      <article class="chart-card table-card">
+        <h3>Genesis wholesale trend</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Quarter</th><th>SUV</th><th>Passenger vehicle</th><th>Total (000s)</th></tr></thead>
+            <tbody id="genesis-table"></tbody>
+          </table>
+        </div>
+      </article>
+    </section>
+
+    <section id="profitability" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">SECTION 04</p>
+        <h2>Financial performance</h2>
+        <p>Hyundai and Kia data use KRW; Toyota data use JPY. Company groups are compared only within their own currency unless ratios are used.</p>
+      </div>
+
+      <div class="comparison-grid thirds">
+        <article class="chart-card metric-card">
+          <p class="chart-kicker">HYUNDAI</p>
+          <h3>Q3 2026</h3>
+          <dl>
+            <div><dt>Revenue</dt><dd>₩45.110T</dd></div>
+            <div><dt>Operating income</dt><dd>₩2.677T</dd></div>
+            <div><dt>Net income</dt><dd>₩1.932T</dd></div>
+            <div><dt>EBITDA</dt><dd>₩4.107T</dd></div>
+            <div><dt>Operating margin</dt><dd>5.9%</dd></div>
+            <div><dt>Net margin</dt><dd>4.3%</dd></div>
+          </dl>
+        </article>
+        <article class="chart-card metric-card">
+          <p class="chart-kicker">KIA</p>
+          <h3>H1 2026</h3>
+          <dl>
+            <div><dt>Revenue</dt><dd>₩62.539T</dd></div>
+            <div><dt>Gross profit</dt><dd>₩11.847T</dd></div>
+            <div><dt>Operating profit</dt><dd>₩4.834T</dd></div>
+            <div><dt>Profit before tax</dt><dd>₩5.703T</dd></div>
+            <div><dt>Net income</dt><dd>₩4.158T</dd></div>
+          </dl>
+        </article>
+        <article class="chart-card metric-card">
+          <p class="chart-kicker">TOYOTA + LEXUS</p>
+          <h3>9M FY2026</h3>
+          <dl>
+            <div><dt>Revenue</dt><dd>¥38.088T</dd></div>
+            <div><dt>Operating income</dt><dd>¥3.197T</dd></div>
+            <div><dt>Income before tax</dt><dd>¥4.188T</dd></div>
+            <div><dt>Net income</dt><dd>¥3.031T</dd></div>
+            <div><dt>Operating margin</dt><dd>8.4%</dd></div>
+            <div><dt>Net margin</dt><dd>8.0%</dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <div class="comparison-grid">
+        <article class="chart-card">
+          <div class="card-head"><div><p class="chart-kicker">MARGIN</p><h3>Operating margin comparison</h3></div></div>
+          <div class="metric-compare">
+            <div class="metric-row"><div class="metric-label"><span>HYUNDAI</span><strong>5.9%</strong></div><div class="track"><span class="fill hyundai" style="--pct:59%"></span></div></div>
+            <div class="metric-row"><div class="metric-label"><span>TOYOTA</span><strong>8.4%</strong></div><div class="track"><span class="fill toyota" style="--pct:84%"></span></div></div>
+          </div>
+        </article>
+        <article class="chart-card">
+          <div class="card-head"><div><p class="chart-kicker">MARGIN</p><h3>Net margin comparison</h3></div></div>
+          <div class="metric-compare">
+            <div class="metric-row"><div class="metric-label"><span>HYUNDAI</span><strong>4.3%</strong></div><div class="track"><span class="fill hyundai" style="--pct:43%"></span></div></div>
+            <div class="metric-row"><div class="metric-label"><span>TOYOTA</span><strong>8.0%</strong></div><div class="track"><span class="fill toyota" style="--pct:80%"></span></div></div>
+          </div>
+        </article>
+      </div>
+
+      <article class="chart-card">
+        <div class="card-head"><div><p class="chart-kicker">TOYOTA</p><h3>Geographic operating income</h3></div></div>
+        <div id="toyota-region-income" class="bar-chart signed"></div>
+      </article>
+
+      <div class="comparison-grid">
+        <article class="chart-card table-card">
+          <h3>Kia geographic revenue</h3>
+          <div id="kia-revenue-chart" class="bar-chart"></div>
+        </article>
+        <article class="chart-card table-card">
+          <h3>Balance sheet scale</h3>
+          <div class="balance-grid">
+            <div><p>Hyundai</p><strong>₩365.4T</strong><span>total assets</span><small>₩236.6T liabilities · ₩128.8T equity</small></div>
+            <div><p>Kia</p><strong>₩106.8T</strong><span>total assets</span><small>₩42.1T liabilities · ₩64.7T equity</small></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="forecast" class="section">
+      <div class="section-heading">
+        <p class="eyebrow">SECTION 05</p>
+        <h2>FY2026 forecast</h2>
+        <p>Toyota's full-year plan, alongside actual first-nine-month performance.</p>
+      </div>
+
+      <div class="comparison-grid">
+        <article class="chart-card wide">
+          <div class="card-head"><div><p class="chart-kicker">TOYOTA + LEXUS</p><h3>Vehicle sales: 9M actual vs full-year forecast</h3></div></div>
+          <div class="forecast-bars">
+            <div class="forecast-row"><span>Consolidated sales</span><div class="pair-track"><i style="--w:75%">7.302M actual</i><i style="--w:100%" class="forecast">9.750M forecast</i></div></div>
+            <div class="forecast-row"><span>T + L vehicle sales</span><div class="pair-track"><i style="--w:76.4%">8.020M actual</i><i style="--w:100%" class="forecast">10.500M forecast</i></div></div>
+            <div class="forecast-row"><span>Total retail sales</span><div class="pair-track"><i style="--w:76.2%">8.607M actual</i><i style="--w:100%" class="forecast">11.300M forecast</i></div></div>
+          </div>
+        </article>
+        <article class="chart-card wide">
+          <div class="card-head"><div><p class="chart-kicker">FORECAST REGIONAL MIX</p><h3>Consolidated sales forecast</h3></div><strong class="total">9.750M</strong></div>
+          <div id="forecast-region-chart" class="bar-chart"></div>
+        </article>
+      </div>
+
+      <div class="comparison-grid thirds">
+        <article class="chart-card metric-card">
+          <p class="chart-kicker">FORECAST FINANCIALS</p>
+          <dl>
+            <div><dt>Revenue</dt><dd>¥50.000T</dd></div>
+            <div><dt>Operating income</dt><dd>¥3.800T</dd></div>
+            <div><dt>Income before tax</dt><dd>¥5.020T</dd></div>
+            <div><dt>Net income</dt><dd>¥3.570T</dd></div>
+            <div><dt>Operating margin</dt><dd>7.6%</dd></div>
+            <div><dt>Net margin</dt><dd>7.1%</dd></div>
+          </dl>
+        </article>
+        <article class="chart-card metric-card">
+          <p class="chart-kicker">FORECAST ELECTRIFIED</p>
+          <dl>
+            <div><dt>HEV</dt><dd>4.633M</dd></div>
+            <div><dt>PHEV</dt><dd>175K</dd></div>
+            <div><dt>BEV</dt><dd>251K</dd></div>
+            <div><dt>FCEV</dt><dd>1K</dd></div>
+            <div><dt>Total xEV</dt><dd>5.060M</dd></div>
+            <div><dt>Electrified share</dt><dd>48.2%</dd></div>
+          </dl>
+        </article>
+        <article class="chart-card metric-card">
+          <p class="chart-kicker">ADDITIONAL TOYOTA</p>
+          <dl>
+            <div><dt>China retail sales</dt><dd>1.393M</dd></div>
+            <div><dt>China subsidiary op. income</dt><dd>¥138.6B</dd></div>
+            <div><dt>China equity profit</dt><dd>¥75.2B</dd></div>
+            <div><dt>Financial services op. income FY25</dt><dd>¥520.2B</dd></div>
+            <div><dt>Financial services FY26</dt><dd>¥556.9B</dd></div>
+          </dl>
+        </article>
+      </div>
+    </section>
+
+    <footer>
+      <div>
+        <p class="eyebrow">METHODOLOGY</p>
+        <p>Figures are transcribed from the supplied Toyota, Hyundai and Kia reports. Hyundai’s Q3, Toyota’s 9M FY2026 and Kia’s H1 periods are not directly comparable. Different currencies are never converted or added together.</p>
+      </div>
+      <div class="sources">
+        <p class="eyebrow">SOURCES</p>
+        <a href="https://onedrive.live.com?cid=1C725B3E49638BB8&id=1C725B3E49638BB8!s449b97c2475f4abc83060e28a34247ae" target="_blank" rel="noreferrer">Q3 2026 Earnings Presentation ↗</a>
+        <a href="https://onedrive.live.com?cid=1C725B3E49638BB8&id=1C725B3E49638BB8!s712f4330d5d44ace830fbf9dc524e965" target="_blank" rel="noreferrer">Hyundai Motor Results PDF ↗</a>
+        <a href="https://onedrive.live.com?cid=1C725B3E49638BB8&id=1C725B3E49638BB8!s01ce9c73da494d9fb8b2d785b7fc5a27" target="_blank" rel="noreferrer">2026 2Q Audit Report ↗</a>
+        <a href="https://onedrive.live.com?cid=1C725B3E49638BB8&id=1C725B3E49638BB8!saa1dbffcf6774f5b8cc6b9dadde623d5" target="_blank" rel="noreferrer">Toyota Report ↗</a>
+      </div>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
